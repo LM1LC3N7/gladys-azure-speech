@@ -4,6 +4,7 @@
 // the answer, no redirect followed, no retry.
 // -----------------------------------------------------------------------------
 
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
@@ -15,6 +16,8 @@ import {
   endpointOf,
 } from '../src/azure.js';
 import { KEY } from './helpers/app.js';
+
+const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
 
 const SSML =
   '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="fr-FR">' +
@@ -49,7 +52,7 @@ const clientFor = (srv) =>
     region: 'westeurope',
     key: KEY,
     endpoint: srv.url,
-    userAgent: 'gladys-azure-speech/0.1.0',
+    userAgent: `gladys-azure-speech/${pkg.version}`,
   });
 
 const request = (signal = AbortSignal.timeout(10_000)) => ({ ssml: SSML, signal });
@@ -77,7 +80,7 @@ test('one POST with the key, SSML, the MP3 format and the user agent; the MP3 ba
   assert.equal(req.headers['ocp-apim-subscription-key'], KEY);
   assert.equal(req.headers['content-type'], 'application/ssml+xml');
   assert.equal(req.headers['x-microsoft-outputformat'], 'audio-24khz-48kbitrate-mono-mp3');
-  assert.equal(req.headers['user-agent'], 'gladys-azure-speech/0.1.0');
+  assert.equal(req.headers['user-agent'], `gladys-azure-speech/${pkg.version}`);
   assert.equal(req.headers.authorization, undefined);
 });
 
