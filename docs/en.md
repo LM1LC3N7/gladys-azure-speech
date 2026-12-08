@@ -94,3 +94,5 @@ The status of the Configuration screen says why:
 The text to speak is sent to Microsoft Azure, to the region of your resource. The integration never writes it
 to the logs or to `/data` (only its length); the clips stay in memory only. A redirect from the Azure address
 is never followed, so the key goes nowhere else.
+
+Azure and its logo are trademarks of Microsoft Corporation. This integration is unofficial and is not affiliated with, endorsed or sponsored by Microsoft Corporation.

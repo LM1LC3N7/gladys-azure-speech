@@ -98,3 +98,5 @@ Le statut de l’écran Configuration dit pourquoi :
 Le texte à dire est envoyé à Microsoft Azure, dans la région de votre ressource. L’intégration ne l’écrit
 jamais dans les journaux ni dans `/data` (seulement sa longueur) ; les clips restent en mémoire seulement. Une
 redirection depuis l’adresse d’Azure n’est jamais suivie : la clé ne part nulle part ailleurs.
+
+Azure et son logo sont des marques de Microsoft Corporation. Cette intégration est non officielle, sans lien avec Microsoft Corporation ni approuvée par Microsoft Corporation.

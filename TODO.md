@@ -40,6 +40,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; Microsoft trademark guidelines (https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks) say its logos can never be used without an express license; no logo, trademark notice kept
 - **0.1.0 set by hand** in package.json, package-lock.json and the manifest
   (`docker_image` `ghcr.io/lm1lc3n7/gladys-azure-speech:0.1.0`); the Release
   workflow takes over afterwards.
