@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-08
+
 ### Changed
 
 - Trademark notice of Azure in the README, the docs and THIRD_PARTY_NOTICES
@@ -35,5 +37,6 @@ the notes of the version's GitHub Release.
   tag) and Chinese characters twice; characters XML forbids are removed; a
   choice that is not a string is refused.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-azure-speech/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-azure-speech/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/LM1LC3N7/gladys-azure-speech/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-azure-speech/releases/tag/v0.1.1
